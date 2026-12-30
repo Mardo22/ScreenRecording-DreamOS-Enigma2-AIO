@@ -2,6 +2,12 @@
 
 All notable changes to the DreamOS build. Designed by Mardo22 (SetTvBox4U).
 
+## 0.6.6
+- **More reliable merging.** The receiver keeps about 1.2 GB of RAM reserved for the video layer (Full HD / WQHD skin), so very little RAM is free during a merge. Merging now also counts the free swap, so it no longer stops with a "not enough memory" error on heavy 4K / WQHD channels.
+- If the channel audio cannot be copied straight into the MKV (for example AAC inside a `.ts` stream), it is **re-encoded automatically** — or, as a last resort, the picture is saved without audio — instead of the merge failing (ffmpeg "exit code 1").
+- **Arabic** (العربية) is now also listed in the Settings → Language help line.
+- Merge time (threads capped so the box stays responsive): a clean Full HD / HD channel is roughly 3–5× the recording length; a 4K / WQHD channel, or a damaged stream, takes longer.
+
 ## 0.6.5
 - **"Watch on phone & PC"** page rewritten: browse all recordings on `/media` (Recordings / Movies / all drives), breadcrumbs, search, download over the home network, newest first.
 - Each recording can be opened in **VLC** (a dialog with the stream link; "Open VLC app" on a phone, `.m3u` on a PC) — plays instead of only downloading. VLC and Download buttons spaced apart so they are easy to tap.
