@@ -1,0 +1,11 @@
+{
+  "version": "0.6.6",
+  "deb": "releases/0.6.6/enigma2-plugin-extensions-screenrecording_0.6.6_arm64.deb",
+  "sha256": "246a0080489ab4820ce67bbca4ca2a10a3fe41bf1fc26793f3b53fc64bff18f9",
+  "notes": {
+    "en": "More reliable merging on 4K / WQHD, automatic audio re-encode, Arabic in the Settings language help.",
+    "sk": "Spolahlivejsie spajanie pri 4K / WQHD, automaticke prekodovanie zvuku, arabcina v nastaveni jazyka.",
+    "de": "Zuverlaessigeres Zusammenfuehren bei 4K / WQHD, automatische Audio-Neukodierung, Arabisch in der Sprachauswahl.",
+    "ar": "دمج اكثر موثوقية في 4K / WQHD، اعادة ترميز الصوت تلقائيا، العربية في اعدادات اللغة."
+  }
+}
