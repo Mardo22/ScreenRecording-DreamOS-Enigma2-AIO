@@ -2,6 +2,11 @@
 
 All notable changes to the DreamOS build. Designed by Mardo22 (SetTvBox4U).
 
+## 0.6.7
+- **Online update check (opt-in, "offer and wait").** When the plugin opens it quietly checks this public GitHub page for a newer version. If there is one, it shows what is new and offers to install it — nothing is installed without your confirmation.
+- The downloaded package is verified by **SHA256** before it is installed; after a successful install the plugin offers to restart Enigma2.
+- Runs entirely in the background (never blocks the on-screen menu) and silently does nothing if the box is offline. Can be turned off in the plugin's settings.
+
 ## 0.6.6
 - **More reliable merging.** The receiver keeps about 1.2 GB of RAM reserved for the video layer (Full HD / WQHD skin), so very little RAM is free during a merge. Merging now also counts the free swap, so it no longer stops with a "not enough memory" error on heavy 4K / WQHD channels.
 - If the channel audio cannot be copied straight into the MKV (for example AAC inside a `.ts` stream), it is **re-encoded automatically** — or, as a last resort, the picture is saved without audio — instead of the merge failing (ffmpeg "exit code 1").
