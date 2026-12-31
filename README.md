@@ -1,4 +1,4 @@
-# Screen Recording 0.6.7 for Dreambox Two (DreamOS)
+# Screen Recording 0.6.8 for Dreambox Two (DreamOS)
 
 **Record what your receiver shows – the menus alone, or the menus together with the playing channel – into one video file, with your remote.**
 
@@ -15,7 +15,7 @@
 
 For about 16 years of Enigma2 – and since the first 4K receivers – you could only take a **picture** of the screen. **Screen Recording records the screen itself as a real video.** It is made for tutorials: start it from the plugin menu, do what you want to show, stop it, and the finished video is saved on the hard disk. A message on the TV tells you when it is ready.
 
-**Current version: 0.6.7** – compiled package for **Dreambox Two · DreamOS · aarch64** (the receiver does not need to build anything).
+**Current version: 0.6.8** – compiled package for **Dreambox Two · DreamOS · aarch64** (the receiver does not need to build anything).
 
 ## Three recording modes
 | Mode | What is recorded | Result |
@@ -53,18 +53,18 @@ All three modes recorded with audio; the menus and the live channel are captured
 ## Installation
 This is a **closed, compiled** package (`.deb`, aarch64). Install it by hand on the receiver:
 
-1. Copy `releases/0.6.7/enigma2-plugin-extensions-screenrecording_0.6.7_arm64.deb` to `/tmp` on the receiver (FTP, user `root`).
+1. Copy `releases/0.6.8/enigma2-plugin-extensions-screenrecording_0.6.8_arm64.deb` to `/tmp` on the receiver (FTP, user `root`).
 2. Connect by telnet / SSH as `root` and run:
    ```sh
-   dpkg -i /tmp/enigma2-plugin-extensions-screenrecording_0.6.7_arm64.deb
+   dpkg -i /tmp/enigma2-plugin-extensions-screenrecording_0.6.8_arm64.deb
    ```
 3. Restart the GUI: `systemctl restart enigma2` (or restart Enigma2 from the menu).
 4. The plugin appears in the blue **Extensions** menu and in **Menu → Plugins**.
 
-You can check the download first with `sha256sum` against [`releases/0.6.7/SHA256SUMS.txt`](releases/0.6.7/SHA256SUMS.txt).
+You can check the download first with `sha256sum` against [`releases/0.6.8/SHA256SUMS.txt`](releases/0.6.8/SHA256SUMS.txt).
 
 ## User guide
-Illustrated guides for 0.6.7 (English / العربية / Slovensky / Deutsch) are in preparation.
+Illustrated guides for 0.6.8 (English / العربية / Slovensky / Deutsch) are in preparation.
 
 ## License
 Free to use in compiled form. See [LICENSE](LICENSE). Decompiling, modifying or selling is not allowed.

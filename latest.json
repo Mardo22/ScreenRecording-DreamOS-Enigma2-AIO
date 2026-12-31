@@ -1,11 +1,11 @@
 {
-  "version": "0.6.7",
-  "deb": "releases/0.6.7/enigma2-plugin-extensions-screenrecording_0.6.7_arm64.deb",
-  "sha256": "19711347314da36c7527730e0af2cd8f96dd07730c5b309c41cd4538d8cac34b",
+  "version": "0.6.8",
+  "deb": "releases/0.6.8/enigma2-plugin-extensions-screenrecording_0.6.8_arm64.deb",
+  "sha256": "9033b84b520651bfdb925ea1f7731763cc0aa2bec226dd10862b74394d74abaa",
   "notes": {
-    "en": "Online update check: when the plugin opens it offers a newer version to install (you confirm; verified by SHA256).",
-    "sk": "Online kontrola aktualizacii: pri otvoreni pluginu ponukne novsiu verziu na instalaciu (potvrdzujes ty; overene cez SHA256).",
-    "de": "Online-Update-Pruefung: beim Oeffnen bietet das Plugin eine neuere Version zur Installation an (du bestaetigst; per SHA256 geprueft).",
-    "ar": "فحص تحديث عبر الانترنت: عند فتح الاضافة تعرض نسخة احدث للتثبيت، انت تؤكد التثبيت."
+    "en": "The automatic update can now be switched on or off in Settings, and the update download verifies GitHub's security certificate (a spoofed file is refused - nothing unverified is installed).",
+    "sk": "Automaticka aktualizacia sa da teraz zapnut alebo vypnut v Nastaveniach a stahovanie overuje bezpecnostny certifikat GitHubu (podvrhnuty subor sa odmietne - nic neovereneho sa nenainstaluje).",
+    "de": "Die automatische Aktualisierung kann jetzt in den Einstellungen an- oder ausgeschaltet werden, und der Download prueft das Sicherheitszertifikat von GitHub (eine gefaelschte Datei wird abgelehnt).",
+    "ar": "يمكن الان تشغيل او ايقاف التحديث التلقائي من الاعدادات، والتنزيل يتحقق من شهادة امان الموقع ويرفض الملف المزور."
   }
 }

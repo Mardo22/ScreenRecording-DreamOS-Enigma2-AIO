@@ -2,6 +2,10 @@
 
 All notable changes to the DreamOS build. Designed by Mardo22 (SetTvBox4U).
 
+## 0.6.8
+- **The automatic update can now be switched on or off** in the plugin's Settings (Settings → "Automatic update").
+- **Safer update download.** The update check now verifies GitHub's TLS security certificate, so a spoofed or tampered download is refused — nothing unverified is ever installed (the package is still additionally checked by SHA256).
+
 ## 0.6.7
 - **Online update check (opt-in, "offer and wait").** When the plugin opens it quietly checks this public GitHub page for a newer version. If there is one, it shows what is new and offers to install it — nothing is installed without your confirmation.
 - The downloaded package is verified by **SHA256** before it is installed; after a successful install the plugin offers to restart Enigma2.
